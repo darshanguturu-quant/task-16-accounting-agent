@@ -1,0 +1,6 @@
+Date,Description,Payee,Amount,Transaction_ID
+2026-10-01,Subscription Invoice #1042,Enterprise Customer A,15000.00,TX-CHK-001
+2026-10-02,Stripe Payout Online Sales,Stripe Payout,8500.00,TX-CHK-002
+2026-10-03,AWS Cloud Compute Monthly,Amazon Web Services,-3200.00,TX-CHK-003
+2026-10-06,Gusto Semi-Monthly Payroll,Gusto Payroll,-12000.00,TX-CHK-004
+2026-10-11,Legal Fees Corporate Restructuring,Wilson Sonsini,-7500.00,TX-CHK-005

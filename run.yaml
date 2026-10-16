@@ -4,16 +4,15 @@
 
 setup_commands:
   - "pip install -r requirements.txt"
-  # - add every other setup step here, in order (env vars, downloads, etc.)
 
 run_commands:
   - "python src/main.py --help"
-  # - the real command(s) that actually run your solution
+  - "python src/main.py demo"
 
-test_commands: []
-  # optional -- commands that run your own tests/checks, if you have any
+test_commands:
+  - "pytest --cov=src --cov-report=term-missing tests/"
 
-notes: ""
+notes: "Autonomous Accounting Agent with double-entry general ledger, bank feed ingestion, anomaly detection, reconciliation, and financial statement generator."
   # anything we should know before running this (e.g. "needs a GPU",
   # "takes about 10 minutes", "expects a sample dataset already present
   # under data/, see docs/ for where to get it")
